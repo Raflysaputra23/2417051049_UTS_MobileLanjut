@@ -138,8 +138,7 @@ class MyApp extends StatelessWidget {
             child: const ProfileView(),
           ),
         );
-      case '/user-home':
-      case '/admin-dashboard':
+      case '/dashboard':
         return MaterialPageRoute<void>(
           settings: settings,
           builder: (_) => ChangeNotifierProvider<ProfileViewModel>(

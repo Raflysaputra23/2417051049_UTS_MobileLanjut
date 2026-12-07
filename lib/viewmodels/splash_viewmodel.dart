@@ -54,10 +54,10 @@ class SplashViewModel extends ChangeNotifier {
               result.message ?? 'Sesi Anda telah berakhir. Silakan masuk kembali.';
           _viewState = ViewState.success;
         case SessionCheckStatus.authenticatedCustomer:
-          _targetRoute = '/user-home';
+          _targetRoute = '/dashboard';
           _viewState = ViewState.success;
         case SessionCheckStatus.authenticatedAdmin:
-          _targetRoute = '/admin-dashboard';
+          _targetRoute = '/dashboard';
           _viewState = ViewState.success;
         case SessionCheckStatus.offlineError:
           _errorMessage = result.message ??

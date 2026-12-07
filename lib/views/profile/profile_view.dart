@@ -452,6 +452,7 @@ class _ProfileViewState extends State<ProfileView> {
 
     final isAdmin = data.user.role == UserRole.admin;
     final avatarUrl = data.profile?.resolvedAvatarUrl;
+    debugPrint('Isi variabel avatarUrl: $avatarUrl');
     final initial = _initialName(data);
     final fieldsEnabled = _isEditing && !vm.isBusy;
 
@@ -488,7 +489,7 @@ class _ProfileViewState extends State<ProfileView> {
                         alignment: Alignment.bottomRight,
                         children: [
                           _buildAvatarWidget(
-                            avatarUrl: avatarUrl,
+                            avatarUrl: "https://mola.forloop.my.id/storage/avatars/21cYWmanSa4d5GYkRsrGsJ1gKogZBiNQRMyezRBy.png",
                             initial: initial,
                             isUpdating: vm.isUpdatingAvatar,
                           ),
@@ -726,6 +727,7 @@ class _ProfileViewState extends State<ProfileView> {
     required String initial,
     required bool isUpdating,
   }) {
+    debugPrint('Isi variabel avatarUrl: $avatarUrl');
     return SizedBox(
       width: 80,
       height: 80,
